@@ -130,7 +130,6 @@ const ciudades = [
     icono: "🌥️",
     pronosticoSemanal: [
       { dia: "Lunes", min: 6, max: 25, estado: "Nublado", icpro: " 🌥️" },
-      { dia: "Lunes", min: 6, max: 25, estado: "Nublado", icpro: " 🌥️" },
       { dia: "Martes", min: 5, max: 23, estado: "Nublado", icpro: " 🌥️" },
       { dia: "Miércoles", min: 8, max: 20, estado: "Soleado", icpro: " 🌞" },
       { dia: "Jueves", min: 7, max: 21, estado: "Soleado", icpro: " 🌞" },
@@ -202,9 +201,9 @@ const mostrarTarjeta = () => {
                 <h5 class="card-title ">${ciudad.capital}</h5>
                 <h6 class="card-title " > ${ciudad.estado}</h6>
                 <h2 class="card-title "> ${ciudad.icono}</h2>
-                <h6 class="card-title " >Temperatura Actual ${ciudad.temperatura}°C</h6>
-                <h6 class="card-title " >Temperatura Mínima de la Semana  ${Math.min(...min)}°C</h6>
-                <h6 class="card-title " >Temperatura Máxima de la Semana  ${Math.max(...max)}°C</h6>              
+                <h6 class="card-title " >Actual ${ciudad.temperatura}°C</h6>
+                <h6 class="card-title " >Mín Semana  ${Math.min(...min)}°C</h6>
+                <h6 class="card-title " >Máx Semana  ${Math.max(...max)}°C</h6>              
                 </div>
               </div>
             </div>
@@ -229,11 +228,11 @@ const infModal = (id) => {
       `<div class="shadow-lg p-4 md-5 bg-body-tentiary rounded ">
                   <h4 class="fw-bold text-center">${item.dia}</h4>
                   <p class="text-center">${item.estado}</p>
-                  <h2 class="text-center">${item.icpro}</h2>
+                  <h1 class="text-center">${item.icpro}</h1>
                   <div>
-                    <p class="text-muted">Mímima ${item.min}°C </p>
-                    <p class="text-muted">Máxima ${item.max}°C</p>
-                    <p class="text-muted">Promedio ${(item.max + item.min) / 2}°C</p>
+                    <span class="text-muted fw-bold"> ${item.min}°C - </span>
+                    <span class="text-muted fw-bold">   ${item.max}°C </span>
+                    <p class="text-muted">Media ${(item.max + item.min) / 2}°C</p>
                   </div>
         </div>`
 
