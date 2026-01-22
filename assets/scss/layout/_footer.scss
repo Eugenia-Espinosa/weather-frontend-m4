@@ -4,14 +4,16 @@
 
 
     text-align: center;
-    margin-top: 3rem;
+    margin-top: 2rem;
     background-color: $color_footer;
     color: $color_texto;
     border: 15px;
+    padding: 15px;
 
     &__texto {
 
         font-family: 'Times New Roman', Times, serif;
+        font-size: 1.5rem;
         
         
 

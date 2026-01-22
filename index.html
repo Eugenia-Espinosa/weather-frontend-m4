@@ -9,7 +9,7 @@
     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
 
   <link rel="stylesheet" href="./assets/css/styles.css" />
-  <link rel="stylesheet" href="./assets/css/styles2.css">
+  
 </head>
 
 <body>
@@ -49,21 +49,23 @@
         </div>
       </div>
     </section>
-    <!-- modal -->
-    <!-- Button trigger modal -->
-<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
-  Launch demo modal
-</button>
 
 <!-- Modal -->
-<div class="modal fade " id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<div class="modal fade modal-xl" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog">
     <div class="modal-content">
+      
       <div class="modal-header">
-        <h1 class="modal-title fs-5" id="modal-title"></h1>
+        <h1 class="modal-title text-center" >Pronóstico Para la Semana</h1>
+        
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body " id="modal_container">
+      <div>
+        <h1 class="modal-title text-center " id="modal-title"></h1>
+        <p class="text-center fs-5" id="estado_semana" >Estado Mayormente <span ></span></p>
+       
+      </div>
+      <div class="modal-body d-flex" id="modal_container">
         ...
       </div>
     </div>
@@ -81,7 +83,7 @@
         <script></script>
   </main>
   <!-- clase metodologia BEM -->
-  <footer class="footer">
+  <footer class="footer ">
     <p class="footer__texto">Creado por: Eugenia Espinosa Ramos para Bootcamp FrontEnd - 2025- Todos los derechos
       reservados ® </p>
   </footer>

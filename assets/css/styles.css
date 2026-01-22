@@ -623,13 +623,15 @@ template {
 
 .footer {
   text-align: center;
-  margin-top: 3rem;
+  margin-top: 2rem;
   background-color: grey;
   color: white;
   border: 15px;
+  padding: 15px;
 }
 .footer__texto {
   font-family: "Times New Roman", Times, serif;
+  font-size: 1.5rem;
 }
 
 .header__title {
@@ -639,6 +641,10 @@ template {
   text-shadow: 4px 4px 8px black;
   margin-top: 3rem;
   margin-bottom: 3rem;
+}
+
+.card {
+  cursor: pointer;
 }
 
 /*# sourceMappingURL=styles.css.map */
