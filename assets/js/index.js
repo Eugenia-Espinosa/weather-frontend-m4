@@ -174,10 +174,6 @@ const ciudades = [
 
 
 ]
-console.log(ciudades)
-
-
-//insertando tarjetas en HTML
 
 let contenedor = document.getElementById("clima_container")
 let galeryModal = document.getElementById("modal_container")
@@ -221,7 +217,7 @@ const infModal = (id) => {
 
   let ciudad = ciudades.find((ciudad) => ciudad.id === id)
   let modalHtlm = "";
-  ciudad.pronosticoSemanal.forEach((item,index) => {
+  ciudad.pronosticoSemanal.forEach((item, index) => {
 
     modalHtlm +=
 
@@ -236,14 +232,11 @@ const infModal = (id) => {
                   </div>
         </div>`
 
-  
-
-  
   })
-  
+
   galeryModal.innerHTML = modalHtlm
   title.innerHTML = (ciudad.capital)
-  
+
 }
 
 
